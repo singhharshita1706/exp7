@@ -1,0 +1,31 @@
+.container {
+  border: 1px solid black;
+  padding: 20px;
+  text-align: center;
+  width: fit-content;
+  margin: 20px auto;
+}
+
+.container h2 {
+  margin-bottom: 20px;
+}
+
+.products {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.product-card {
+  border: 1px solid #ccc;
+  padding: 15px 25px;
+  border-radius: 8px;
+  width: 180px;
+  text-align: center;
+  background-color: #fafafa;
+}
+
+.product-card h3 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
